@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+.hero {
+    text-align: center;
+    
+}
+.hero {
+    background-color: azure;
+}
+.about {
+    background-color: azure;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.about > h2 > ul > li {
+    background-color: aliceblue;
+    border-radius: 50px;
+}
+.hobby {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    margin-top: 30px;
+
+}
+.hobby li {
+    background-color: darkolivegreen;
+    padding: 10px 20px;
+    border-radius: 45px;
+     box-shadow: -15px 0 10px 0 rgba(0, 0, 0, 0.2)
+}
+.header a {
+    background-color: azure;
+    padding: 10px 20px;
+    border-radius: 45px;
+}
+
+
+
+.hero img {
+
+    border-radius: 50px;
+}
+.hero p {
+    color: darkolivegreen;
+}
+.hero h1 {
+    color: darkolivegreen;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    margin-left: 0px;
+    margin-right: 0px;
+    background-color: darkolivegreen;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+p {
+    text-align: center;
+}
+
+header > div {
+    font-size: 50px;
+   color: black;
+font-weight: 900;
+margin-left: 230px;
+}
+
+h1 {
+    text-align: center;
+}
+
+header > div > nav > a {
+   text-decoration: none;
+    font-size: 26px;
+    color: black;
+    font-weight: 500;
+    margin-left: 20px ;
+
+}
+
+.skills {
+    background-color: azure;
+}
+.skills  h3 {
+    text-align: center;
+    padding: 50px;
+    background-color: azure;
+    border-radius: 25px;
+    font-size: 30px;
+}
+.skills-card {
+    width: 180px;
+    background-color:darkolivegreen;
+    padding: 30px 20px;
+    border-radius: 25px;
+    text-align: center;
+}
+.skills-icon {
+    font-size:  3rem;
+    margin-bottom: 20px;
+    
+    
+}
+
+
+.skills-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-weight: 900;
+}
+.skills-card p {
+    font-size: 16px;
+}
+.skills-list {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding-bottom: 80px;
+   
+}
+.skills-card {
+      
+     box-shadow: -15px 0 10px 0 rgba(0, 0, 0, 0.2); 
+}
